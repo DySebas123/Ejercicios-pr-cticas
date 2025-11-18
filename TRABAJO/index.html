@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios a Resolver</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Ejercicios prácticas</h1>
+    </header>
+
+    <form class="grid">
+        <div class="cuadro">
+            <h2>Verificador PAR, IMPAR o CERO</h2>
+            <div>
+                <label>Ingrese un número: </label>
+                <input id="num" type="text"><br>
+            </div>
+            <br>
+            <input class="button" type="button" onclick="ejr01()" name="verifica" value="VERIFIQUE">
+            <p id="mostrar1" class="cuadro--result"></p>
+        </div>
+
+        <div class="cuadro">
+            <h2>Imprimir Números del 10 a 1 usando BUCLE</h2>
+            <label>Compruebelo: </label>
+            <input class="button" type="button" onclick="ejr02()" name="mostrar" value="MOSTRAR">
+            <p id="mostrar2" class="cuadro--result"></p>
+        </div>
+
+        <div class="cuadro">
+            <h2>Área de un Triángulo</h2>
+            <div>
+                <label>Ingrese la base: </label>
+                <input id="base" type="text">
+            </div>
+            <br>
+            <div>
+                <label>Ingrese la altura: </label>
+                <input id="altura" type="text"><br>
+            </div>
+            <br>
+            <input class="button" type="button" onclick="ejr03()" name="resultado" value="RESULTADO">
+            <p id="mostrar3" class="cuadro--result"></p>
+        </div>
+
+        <div class="cuadro">
+            <h2>Imprimir Números del 1 al 20 con ARRAY si es PAR o IMPAR</h2>
+            <input class="button" type="button" onclick="ejr04()" name="mostrar" value="MOSTRAR">
+            <p id="mostrar4" class="cuadro--result"></p>
+        </div>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>

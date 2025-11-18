@@ -1,0 +1,58 @@
+:root {
+    --verdeClaro : #88DC65;
+    --blanco: #ffffff;
+    --anaranjado: #FE8330;
+
+}
+
+body {
+    background-color: var(--verdeClaro);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #11368e;
+    padding: 10px 0;
+    margin: 0;
+}
+
+.header {
+    text-align: center;
+}
+
+h1 {
+    font-size: 45px;
+}
+
+h1, h2, p {
+    color: var(--blanco);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+}
+
+.cuadro {
+    background-color: var(--anaranjado);
+    width: 90%;
+    max-width: 800px;
+    height: 100%;
+    padding: 60px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+.cuadro--result {
+    background-color: #454546;
+    padding: 15px;
+    border-radius: 9px;
+}
+
+.button {
+    background-color: var(--blanco);
+    border: none;
+    padding: 5px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
